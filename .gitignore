@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.csv
+*.mp4
+*.svo
+*.svo2
+recordings/
+reports/
+results/
+*.html

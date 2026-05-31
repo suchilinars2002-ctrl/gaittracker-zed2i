@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+matplotlib
+openpyxl
+customtkinter
+Pillow
+python-docx
+# pyzed устанавливается отдельно в составе Stereolabs ZED SDK 5.x
